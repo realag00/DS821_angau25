@@ -1,0 +1,4 @@
+nlp_method,roc_auc,pr_auc,best_f1,precision,recall,threshold
+1. Domain Risk Lexicon (Zero-Shot),0.675,0.3946,0.5556,0.5769,0.5357,0.0337
+2. Multinomial Naive Bayes (5-Fold CV),0.6294,0.363,0.4472,0.2895,0.9821,0.0
+3. Multilingual NLI Transformer (Zero-Shot),0.8247,0.6481,0.6538,0.7083,0.6071,0.3307

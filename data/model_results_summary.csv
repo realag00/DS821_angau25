@@ -1,0 +1,11 @@
+target,model,roc_auc,pr_auc,log_loss
+target_loss_t1,M1_LogReg_Numbers_Only,0.7542,0.5294,0.516
+target_loss_t1,M2_LogReg_Text_Only,0.6157,0.3988,0.5831
+target_loss_t1,M3_LogReg_Combined,0.752,0.536,0.5168
+target_loss_t1,M4a_GBDT_Numbers_Only,0.7397,0.4948,0.5345
+target_loss_t1,M4b_GBDT_Combined,0.7349,0.4884,0.5431
+target_neg_equity_t1,M1_LogReg_Numbers_Only,0.8863,0.6941,0.184
+target_neg_equity_t1,M2_LogReg_Text_Only,0.6978,0.3349,0.3125
+target_neg_equity_t1,M3_LogReg_Combined,0.8661,0.6833,0.1895
+target_neg_equity_t1,M4a_GBDT_Numbers_Only,0.9376,0.7421,0.1696
+target_neg_equity_t1,M4b_GBDT_Combined,0.9331,0.7219,0.1794
